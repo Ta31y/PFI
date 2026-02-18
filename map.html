@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>StolperStories Groningen</title>
+
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <header class="intro-header">
+      <div class="intro-header-left">
+        <img
+          class="intro-logo"
+          src="images/logogoed.png"
+          alt="StolperStories logo"
+        />
+
+        <div class="intro-titlewrap">
+          <h1 class="intro-title">StolperStories Groningen</h1>
+          <p class="intro-subtitle">Schoolholm Interactief bord</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="map-under-header">
+      <div id="map"></div>
+      <div class="mapfade"></div>
+    </main>
+
+    <div id="schoolholmHubModal" class="modal" aria-hidden="true">
+      <div class="modal-backdrop" data-close="1"></div>
+
+      <div
+        class="modal-card hub-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="hubTitle"
+        aria-describedby="hubDesc"
+      >
+        <h3 id="hubTitle">Schoolholm 26 (Beth Zekenim)</h3>
+        <p id="hubDesc" class="modal-desc">
+          Kies een naam. Gebruik <b>↑ ↓ ← →</b> om te bewegen. Druk <b>Spatie</b>
+          om te openen. Ga omhoog naar <b>X</b> om te sluiten.
+        </p>
+
+        <div id="hubList" class="hub-list" aria-label="Schoolholm-namen"></div>
+
+        <button
+          id="hubClose"
+          class="modal-close"
+          type="button"
+          aria-label="Sluiten"
+        >
+          ✕
+        </button>
+      </div>
+    </div>
+
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

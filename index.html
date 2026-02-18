@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stolpersteine Groningen — Intro</title>
+
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./intro.css" />
+  </head>
+
+  <body class="intro-body">
+    <header class="topbar">
+      <div class="brand">
+        <img
+          src="images/logogoed.png"
+          alt="Logo StolperStories Groningen"
+          class="brand-logo"
+        />
+        <div>
+          <h1>StolperStories Groningen</h1>
+          <p>Schoolholm Interactief bord</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="helpBtn" class="btn choice-btn" type="button">
+          🔊 Uitleg voorlezen
+        </button>
+      </div>
+    </header>
+
+    <div class="intro-bg" aria-hidden="true"></div>
+
+    <main class="intro-shell">
+      <section class="intro-hero">
+        <div class="intro-left">
+          <h2 class="intro-title">Welkom</h2>
+
+          <p class="intro-lead">
+            Dit interactieve bord helpt je om Stolpersteine in Groningen te
+            ontdekken en de persoonlijke verhalen achter de namen te lezen.
+          </p>
+
+          <p class="intro-lead">
+            Op de kaart zie je waar de stenen liggen en kun je een naam
+            selecteren om meer te leren over het leven van de persoon die daar
+            wordt herdacht.
+          </p>
+
+          <p class="intro-lead">
+            <b>De Schoolholm</b> vormt het centrale punt van dit bord. Deze
+            locatie vertelt het gezamenlijke verhaal van de bewoners van Beth
+            Zekenim en laat zien hoe één plek meerdere levens en herinneringen
+            met elkaar verbindt.
+          </p>
+
+          <div class="intro-actions" aria-label="Hoofdacties">
+            <button
+              id="startBtn"
+              class="btn choice-btn intro-primary"
+              type="button"
+            >
+              Naar de kaart
+            </button>
+
+            <button id="howBtn" class="btn choice-btn" type="button">
+              Hoe werkt het?
+            </button>
+
+            <button
+              id="silentBtn"
+              class="btn choice-btn"
+              type="button"
+              aria-pressed="true"
+            >
+              Geluid: aan
+            </button>
+          </div>
+
+          <div class="intro-hint">
+            <p>Gebruik de joystick om het bord te bedienen.</p>
+            <p>Met <b>↑ ↓ ← →</b> beweeg je door het scherm.</p>
+            <p>Druk op knopje <b>1</b> om een keuze te maken.</p>
+          </div>
+        </div>
+
+        <aside class="intro-right" aria-label="Beelden">
+          <div class="intro-glass">
+            <div class="intro-glass-top"></div>
+
+            <div class="intro-slide-frame">
+              <img
+                id="introSlideImg"
+                class="intro-slide-img"
+                alt="Intro afbeelding"
+              />
+            </div>
+
+            <div
+              id="introSlideDots"
+              class="intro-slide-dots"
+              aria-label="Afbeelding selectie"
+            ></div>
+          </div>
+        </aside>
+      </section>
+      <div class="intro-qr">
+        <img
+          src="images/qr.jpg"
+          alt="QR-code om de StolperStories app te downloaden"
+          class="intro-qr-img"
+        />
+
+        <p class="intro-qr-text">
+          Scan de QR-code om de <b>StolperStories</b>-app te downloaden en meer
+          verhalen te ontdekken op je eigen telefoon.
+        </p>
+      </div>
+    </main>
+
+    <script src="./intro.js"></script>
+  </body>
+</html>

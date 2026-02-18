@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stolperstein Profiel</title>
+    <link rel="stylesheet" href="./profile.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="back" href="map.html" aria-label="Terug naar kaart"
+        >← Terug naar kaart</a
+      >
+
+      <div class="nav">
+        <button
+          id="prevBtn"
+          class="navbtn"
+          type="button"
+          aria-label="Vorige profiel"
+        >
+          ← Vorige
+        </button>
+        <button
+          id="nextBtn"
+          class="navbtn"
+          type="button"
+          aria-label="Volgende profiel"
+        >
+          Volgende →
+        </button>
+        <button
+          id="speakBtn"
+          class="navbtn navbtn-accent"
+          type="button"
+          aria-label="Lees verhaal voor"
+        >
+          🔊 Voorlezen
+        </button>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="profile-grid">
+        <div class="profile-left">
+          <section class="hero panel">
+            <div class="hero-left">
+              <div class="badge-square" aria-hidden="true"></div>
+
+              <div class="headline">
+                <h1 id="name">Laden…</h1>
+                <p id="address" class="muted"></p>
+                <p id="subtitle" class="muted small"></p>
+              </div>
+            </div>
+
+            <div class="hero-right">
+              <div class="pill" id="groupPill">—</div>
+              <div class="pill" id="idPill">—</div>
+            </div>
+          </section>
+
+          <section class="panel facts">
+            <h2 class="section-title">Tijdlijn</h2>
+
+            <div class="grid">
+              <div class="box">
+                <div class="label">Geboren</div>
+                <div id="born" class="value">—</div>
+                <div id="bornPlace" class="hint"></div>
+              </div>
+
+              <div class="box">
+                <div class="label">Gedeporteerd</div>
+                <div id="deported" class="value">—</div>
+                <div id="deportedFrom" class="hint"></div>
+              </div>
+
+              <div class="box">
+                <div class="label">Vermoord / Overleden</div>
+                <div id="murdered" class="value">—</div>
+                <div id="diedWhere" class="hint"></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel story">
+            <h2 class="section-title">Verhaal</h2>
+
+            <article class="story-card">
+              <p id="storyIntro" class="story-intro">—</p>
+
+              <div class="divider"></div>
+
+              <div class="story-grid">
+                <div>
+                  <h3 class="subhead">Voor de oorlog</h3>
+                  <p id="storyBefore" class="muted">—</p>
+                </div>
+
+                <div>
+                  <h3 class="subhead">Wat er gebeurde</h3>
+                  <p id="storyDuring" class="muted">—</p>
+                </div>
+
+                <div class="span2">
+                  <h3 class="subhead">Waarom deze steen hier ligt</h3>
+                  <p id="storyWhyHere" class="muted">—</p>
+                </div>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="quote">
+                <div class="quote-mark" aria-hidden="true">“</div>
+                <p id="quoteText" class="quote-text muted">—</p>
+              </div>
+            </article>
+          </section>
+
+          <section class="panel sources">
+            <h2 class="section-title">Notities & bronnen</h2>
+            <p class="muted small">
+              Dit is een prototype. Je kunt later per persoon echte bronnen
+              toevoegen (links, archiefnummers, enz.).
+            </p>
+            <ul id="sourcesList" class="sources-list"></ul>
+          </section>
+
+          <p class="kbdhint muted small">
+            Joystick:
+            <b>↑ ↓ ← →</b> bewegen • <b>1</b> selecteren
+          </p>
+        </div>
+
+        <aside class="profile-right">
+          <section class="panel media">
+            <h2 class="section-title">Beelden</h2>
+
+            <div class="slideshow">
+              <div class="slide-frame">
+                <img
+                  id="slideImg"
+                  class="slide-img"
+                  alt="Afbeelding bij dit profiel"
+                />
+              </div>
+
+              <div
+                id="slideDots"
+                class="slide-dots"
+                aria-label="Afbeelding selectie"
+              ></div>
+            </div>
+
+            <p id="slideHint" class="muted small" style="margin: 10px 0 0">
+              Klik/tap op de bolletjes om te wisselen.
+            </p>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <script src="./data.js"></script>
+    <script src="./profile.js"></script>
+  </body>
+</html>
